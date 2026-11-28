@@ -1,123 +1,113 @@
-
 <div align="center">
 
-# Adhish M P
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · adhishmanikandan</sub></p>
+<h1>Adhish</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-### MCA Student | Developer | Curious About How Things Work
-
-<p>
-  <a href="https://github.com/AdhishManikandan">
-    <img src="https://img.shields.io/badge/GitHub-AdhishManikandan-181717?style=flat&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/Location-Kerala%2C%20India-0A66C2?style=flat" />
-  <img src="https://img.shields.io/badge/Focus-Computer%20Science-6C63FF?style=flat" />
-</p>
-
+<p><a href="https://github.com/adhishmanikandan">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/213176687?u=4f53cf70be75f3f105242c3e1103e24ae765570d&amp;v=4" width="180" alt="Adhish GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
----
+<h2>What teams can evaluate quickly</h2>
 
-## `$ whoami`
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Python · JavaScript · PowerShell</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>5 repositories · 1 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>28 contributions · 5 active days</p></td>
+</tr>
+</table>
 
-I'm an MCA student with a BCA background, interested in software,
-systems, networking and cybersecurity.
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-I like understanding how things work beneath the surface rather
-than just using them. Currently building my fundamentals,
-experimenting with technology and learning by breaking things
-in controlled environments.
+<h2>Proof at a glance</h2>
 
-- 🎓 MCA student
-- 💻 Interested in software development and cybersecurity
-- 🐧 Exploring Linux, networking and system internals
-- 🔍 Learning through experimentation, projects and documentation
-- 🚀 Trying to build things worth showing
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>5</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>28</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
----
-
-## `$ tech-stack`
-
-### Languages
-
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=adhishmanikandan"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=adhishmanikandan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213176687%3Fu%3D4f53cf70be75f3f105242c3e1103e24ae765570d%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=adhishmanikandan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213176687%3Fu%3D4f53cf70be75f3f105242c3e1103e24ae765570d%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Adhish GitHub proof metrics" />
+</picture></a>
 </p>
 
-### Web Development
+<h2>Selected work</h2>
 
-<p>
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" />
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=adhishmanikandan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213176687%3Fu%3D4f53cf70be75f3f105242c3e1103e24ae765570d%26v%3D4&repos=adhishmanikandan%2Fharbor-wholesale-platform&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=adhishmanikandan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213176687%3Fu%3D4f53cf70be75f3f105242c3e1103e24ae765570d%26v%3D4&repos=adhishmanikandan%2Fharbor-wholesale-platform&v=recruiter-projects-1&mode=dark" width="100%" alt="Adhish selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/AdhishManikandan/harbor-wholesale-platform">harbor-wholesale-platform</a></h3>
+<p>A selected public project.</p>
+<p><sub>JavaScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/AdhishManikandan/harbor-wholesale-platform">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=adhishmanikandan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213176687%3Fu%3D4f53cf70be75f3f105242c3e1103e24ae765570d%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=adhishmanikandan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213176687%3Fu%3D4f53cf70be75f3f105242c3e1103e24ae765570d%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Adhish technology stack" />
+</picture>
 </p>
 
-### Database & Tools
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>96% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>3% of public code</sub></td>
+<td width="20%" align="center"><strong>PowerShell</strong><br /><sub>0% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>0% of public code</sub></td>
+<td width="20%" align="center"><strong>C</strong><br /><sub>0% of public code</sub></td>
+</tr>
+</table>
 
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=adhishmanikandan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213176687%3Fu%3D4f53cf70be75f3f105242c3e1103e24ae765570d%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=adhishmanikandan&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213176687%3Fu%3D4f53cf70be75f3f105242c3e1103e24ae765570d%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Adhish contribution activity" />
+</picture>
 </p>
 
----
+<hr />
 
-## `$ projects`
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/adhishmanikandan">GitHub</a></td>
+</tr>
+</table>
 
-### 🌊 Harbor
-**Wholesale Marketplace Platform**
-
-A full-stack platform designed to connect wholesalers and
-retailers through product management, purchasing workflows
-and credit-based transactions.
-
-- Frontend: React, Vite, Tailwind CSS, Axios
-- Backend: Node.js, Express.js
-- Database: PostgreSQL, Prisma ORM
-- Authentication: JWT
-
-[Explore Repository](https://github.com/AdhishManikandan)
-
----
-
-## `$ currently_learning`
-
-- Computer Networking
-- Linux & System Administration
-- Python
-- Data Structures & Algorithms
-- Cybersecurity fundamentals
-
----
-
-## `$ github_activity`
-
-<div align="center">
-
-<img height="165"
-src="https://github-readme-stats.vercel.app/api?username=AdhishManikandan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="165"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdhishManikandan&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=AdhishManikandan&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-<div align="center">
-
-*"Understand the system. Experiment. Build. Repeat."*
-
-</div>
+<p align="center"><sub>Adhish · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=adhishmanikandan">GitSkins</a></sub></p>
